@@ -103,13 +103,11 @@ Content jobs need `edit_others_posts`, the media job `upload_files`, and the sto
 
 ### Activity Tracking
 
-For the roles chosen on the **Tools** screen, the plugin logs what WP Activity Log does not, as WP Activity Log events:
+The theme logs what WP Activity Log does not record, as WP Activity Log events, for the roles that it tracks. The Activity Log tools read these events:
 
-- **Editing time** (event 99102): the seconds a wp-admin tab is in front and in use. Reports show it as `tracked_minutes`.
+- **Editing time** (event 99102): the seconds when a wp-admin tab is in front and in use. Reports show it as `tracked_minutes`.
 - **Term changes** (event 99100): brands, tags, and other terms of an item, before and after.
 - **Custom prices** (event 99101): changes of the meta fields set under Price Fields.
-
-It is off until a role is chosen. Let the people you track know about it.
 
 ## Configuration
 
@@ -142,7 +140,7 @@ twee-mcp/
 Each module is a folder with a `module.php`. The plugin ships these in `plugin/modules/`:
 
 - `wp` - posts, terms, comments, media, the site, and search, with their jobs, prompts, and bulk actions. It is always on.
-- `activity` - WP Activity Log reports and tracking.
+- `activity` - WP Activity Log reports.
 - `blocks` - ACF Pro blocks.
 - `images` - stock photo providers.
 - `woo` - WooCommerce products, orders, and coupons.

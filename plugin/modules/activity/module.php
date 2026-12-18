@@ -1,7 +1,7 @@
 <?php
 /**
  * Module: Activity Log
- * Description: Reports of the events WP Activity Log records, and the activity tracking that adds to them.
+ * Description: Reports of the events WP Activity Log records, and of the editing time, term and price changes the theme adds to them.
  *
  * @package Twee_MCP
  */
@@ -9,11 +9,10 @@
 defined('ABSPATH') or exit;
 
 require_once __DIR__ . '/activity.php';
-require_once __DIR__ . '/tracking.php';
 
 
 /**
- * The activity tools and the activity tracking need WP Activity Log
+ * The activity tools need WP Activity Log
  */
 add_filter('twcp_modules', function(array $modules): array {
 	$modules['activity'] = ['plugin' => 'WP Activity Log', 'active' => twcp_activity_active()];
